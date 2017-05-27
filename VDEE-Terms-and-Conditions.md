@@ -1,4 +1,4 @@
-** Privacy **
+**Privacy**
 
 In order to get the best out of VDEE,
 
